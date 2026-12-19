@@ -1,0 +1,64 @@
+/*
+ * Calm Journal — Single Source of Truth Design Tokens
+ * Every page, card, title, and control MUST use these tokens
+ * so visual identity stays 100% consistent across the whole app.
+ */
+:root {
+  /* Palette: Warm oat beige, soft latte, cocoa espresso */
+  --bg-canvas: #f6f0e6;
+  --bg-sidebar: #efe6d8;
+  --bg-card: #fcf9f4;
+  --bg-input: #f8f3eb;
+  --bg-drawer: #f3eae0;
+  --bg-hover: #e7dac8;
+
+  --border-soft: #e2d4c1;
+  --border-strong: #d3bfa7;
+
+  --text-main: #4a3b31;
+  --text-muted: #847061;
+  --text-faint: #a69586;
+
+  --accent: #a67b5b;
+  --accent-hover: #8c6345;
+  --accent-soft: #eadac7;
+  --accent-on: #fcf9f4;
+
+  /* Soft Pastel Semantic Colors */
+  --pastel-sage-bg: #e5efe6;
+  --pastel-sage-fg: #4d6b51;
+
+  --pastel-peach-bg: #f6e4dc;
+  --pastel-peach-fg: #8e5947;
+
+  --pastel-lavender-bg: #efe5f0;
+  --pastel-lavender-fg: #6e5474;
+
+  --pastel-honey-bg: #f6ecd6;
+  --pastel-honey-fg: #856834;
+
+  --pastel-rose-bg: #f5e0e0;
+  --pastel-rose-fg: #8e4b4b;
+
+  /* Typography */
+  --font-soft: 'Nunito', ui-rounded, 'Hiragino Maru Gothic ProN', 'SF Pro Rounded', 'Segoe UI', sans-serif;
+
+  /* Consistent Heading Scale (identical across EVERY page) */
+  --page-title-size: 1.5rem;
+  --page-title-weight: 800;
+  --page-subtitle-size: 0.85rem;
+  --card-title-size: 0.96rem;
+  --body-size: 0.92rem;
+
+  /* Spacing & Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --sidebar-width: 244px;
+  --drawer-width: 340px;
+
+  --shadow-soft: 0 2px 10px rgba(74, 59, 49, 0.06);
+  --shadow-modal: 0 12px 36px rgba(74, 59, 49, 0.16);
+}
